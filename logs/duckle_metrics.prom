@@ -7,7 +7,7 @@ duckle_run_last_status{pipeline="p_mqibjif4_ab7ky"} 1
 # TYPE duckle_run_last_duration_seconds gauge
 duckle_run_last_duration_seconds{pipeline="j1"} 4.896
 duckle_run_last_duration_seconds{pipeline="p_mq8im44j_82f81"} 11.564
-duckle_run_last_duration_seconds{pipeline="p_mqibjif4_ab7ky"} 0.668
+duckle_run_last_duration_seconds{pipeline="p_mqibjif4_ab7ky"} 1.188
 # HELP duckle_run_last_rows Rows written across all sinks in the most recent run.
 # TYPE duckle_run_last_rows gauge
 duckle_run_last_rows{pipeline="j1"} 0
@@ -17,7 +17,7 @@ duckle_run_last_rows{pipeline="p_mqibjif4_ab7ky"} 0
 # TYPE duckle_run_last_timestamp_seconds gauge
 duckle_run_last_timestamp_seconds{pipeline="j1"} 1781715686
 duckle_run_last_timestamp_seconds{pipeline="p_mq8im44j_82f81"} 1781124253
-duckle_run_last_timestamp_seconds{pipeline="p_mqibjif4_ab7ky"} 1781716014
+duckle_run_last_timestamp_seconds{pipeline="p_mqibjif4_ab7ky"} 1781719086
 # HELP duckle_runs_window Runs by status within the retained history window (not a lifetime counter).
 # TYPE duckle_runs_window gauge
 duckle_runs_window{pipeline="j1",status="ok"} 6
@@ -26,6 +26,6 @@ duckle_runs_window{pipeline="j1",status="cancelled"} 0
 duckle_runs_window{pipeline="p_mq8im44j_82f81",status="ok"} 1
 duckle_runs_window{pipeline="p_mq8im44j_82f81",status="error"} 2
 duckle_runs_window{pipeline="p_mq8im44j_82f81",status="cancelled"} 0
-duckle_runs_window{pipeline="p_mqibjif4_ab7ky",status="ok"} 7
-duckle_runs_window{pipeline="p_mqibjif4_ab7ky",status="error"} 0
+duckle_runs_window{pipeline="p_mqibjif4_ab7ky",status="ok"} 8
+duckle_runs_window{pipeline="p_mqibjif4_ab7ky",status="error"} 1
 duckle_runs_window{pipeline="p_mqibjif4_ab7ky",status="cancelled"} 0

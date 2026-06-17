@@ -29,7 +29,7 @@
               "value": "application/json"
             }
           ],
-          "responsePath": "/result/cities",
+          "responsePath": "",
           "materialize": "duckdbfile"
         },
         "schema": [
@@ -46,130 +46,148 @@
         ],
         "sampleRows": [
           {
-            "currency": "usd",
-            "gasoline": "5.3550",
-            "midGrade": "5.5750",
-            "premium": "5.9030",
-            "diesel": "6.0370",
-            "name": "Bellingham",
-            "lowername": "bellingham"
-          },
-          {
-            "currency": "usd",
-            "gasoline": "5.6630",
-            "midGrade": "5.9090",
-            "premium": "6.1880",
-            "diesel": "6.4190",
-            "name": "Bremerton",
-            "lowername": "bremerton"
-          },
-          {
-            "currency": "usd",
-            "gasoline": "5.4610",
-            "midGrade": "5.6970",
-            "premium": "5.9160",
-            "diesel": "6.6030",
-            "name": "Olympia",
-            "lowername": "olympia"
-          },
-          {
-            "currency": "usd",
-            "gasoline": "5.1220",
-            "midGrade": "5.4250",
-            "premium": "5.6790",
-            "diesel": "6.0260",
-            "name": "Richland-Kennewick-Pasco",
-            "lowername": "richland-kennewick-pasco"
-          },
-          {
-            "currency": "usd",
-            "gasoline": "5.7470",
-            "midGrade": "6.0050",
-            "premium": "6.2420",
-            "diesel": "6.6910",
-            "name": "Seattle-Bellevue-Everett",
-            "lowername": "seattle-bellevue-everett"
-          },
-          {
-            "currency": "usd",
-            "gasoline": "4.9840",
-            "midGrade": "5.2500",
-            "premium": "5.5380",
-            "diesel": "6.0400",
-            "name": "Spokane",
-            "lowername": "spokane"
-          },
-          {
-            "currency": "usd",
-            "gasoline": "5.5880",
-            "midGrade": "5.8400",
-            "premium": "6.0660",
-            "diesel": "6.5850",
-            "name": "Tacoma",
-            "lowername": "tacoma"
-          },
-          {
-            "currency": "usd",
-            "gasoline": "5.2010",
-            "midGrade": "5.4300",
-            "premium": "5.7320",
-            "diesel": "6.1380",
-            "name": "Yakima",
-            "lowername": "yakima"
-          },
-          {
-            "currency": "usd",
-            "gasoline": "5.3630",
-            "midGrade": "5.6460",
-            "premium": "5.8650",
-            "diesel": "6.1770",
-            "name": "Vancouver",
-            "lowername": "vancouver"
-          },
-          {
-            "currency": "usd",
-            "gasoline": "4.8320",
-            "midGrade": "0.0000",
-            "premium": "4.7490",
-            "diesel": "5.9560",
-            "name": "Clarkson",
-            "lowername": "clarkson"
-          },
-          {
-            "currency": "usd",
-            "gasoline": "5.3960",
-            "midGrade": "5.7070",
-            "premium": "5.9120",
-            "diesel": "6.2300",
-            "name": "Longview",
-            "lowername": "longview"
-          },
-          {
-            "currency": "usd",
-            "gasoline": "5.3320",
-            "midGrade": "5.3960",
-            "premium": "5.6760",
-            "diesel": "6.2040",
-            "name": "Mount Vernon-Anacortes",
-            "lowername": "mount vernon-anacortes"
-          },
-          {
-            "currency": "usd",
-            "gasoline": "5.3210",
-            "midGrade": "5.7090",
-            "premium": "5.7720",
-            "diesel": "6.4160",
-            "name": "Walla Walla",
-            "lowername": "walla walla"
-          },
-          {
-            "currency": "usd",
-            "gasoline": "5.1130",
-            "midGrade": "5.3340",
-            "premium": "5.5300",
-            "diesel": "6.1340",
-            "name": "Wenatchee",
-            "lowername": "wenatchee"
+            "success": true,
+            "result": {
+              "state": [
+                {
+                  "currency": "usd",
+                  "name": "Washington",
+                  "lowername": "washington",
+                  "gasoline": "5.4680",
+                  "midGrade": "5.7650",
+                  "premium": "6.0090",
+                  "diesel": "6.3990"
+                }
+              ],
+              "cities": [
+                {
+                  "currency": "usd",
+                  "gasoline": "5.3550",
+                  "midGrade": "5.5750",
+                  "premium": "5.9030",
+                  "diesel": "6.0370",
+                  "name": "Bellingham",
+                  "lowername": "bellingham"
+                },
+                {
+                  "currency": "usd",
+                  "gasoline": "5.6630",
+                  "midGrade": "5.9090",
+                  "premium": "6.1880",
+                  "diesel": "6.4190",
+                  "name": "Bremerton",
+                  "lowername": "bremerton"
+                },
+                {
+                  "currency": "usd",
+                  "gasoline": "5.4610",
+                  "midGrade": "5.6970",
+                  "premium": "5.9160",
+                  "diesel": "6.6030",
+                  "name": "Olympia",
+                  "lowername": "olympia"
+                },
+                {
+                  "currency": "usd",
+                  "gasoline": "5.1220",
+                  "midGrade": "5.4250",
+                  "premium": "5.6790",
+                  "diesel": "6.0260",
+                  "name": "Richland-Kennewick-Pasco",
+                  "lowername": "richland-kennewick-pasco"
+                },
+                {
+                  "currency": "usd",
+                  "gasoline": "5.7470",
+                  "midGrade": "6.0050",
+                  "premium": "6.2420",
+                  "diesel": "6.6910",
+                  "name": "Seattle-Bellevue-Everett",
+                  "lowername": "seattle-bellevue-everett"
+                },
+                {
+                  "currency": "usd",
+                  "gasoline": "4.9840",
+                  "midGrade": "5.2500",
+                  "premium": "5.5380",
+                  "diesel": "6.0400",
+                  "name": "Spokane",
+                  "lowername": "spokane"
+                },
+                {
+                  "currency": "usd",
+                  "gasoline": "5.5880",
+                  "midGrade": "5.8400",
+                  "premium": "6.0660",
+                  "diesel": "6.5850",
+                  "name": "Tacoma",
+                  "lowername": "tacoma"
+                },
+                {
+                  "currency": "usd",
+                  "gasoline": "5.2010",
+                  "midGrade": "5.4300",
+                  "premium": "5.7320",
+                  "diesel": "6.1380",
+                  "name": "Yakima",
+                  "lowername": "yakima"
+                },
+                {
+                  "currency": "usd",
+                  "gasoline": "5.3630",
+                  "midGrade": "5.6460",
+                  "premium": "5.8650",
+                  "diesel": "6.1770",
+                  "name": "Vancouver",
+                  "lowername": "vancouver"
+                },
+                {
+                  "currency": "usd",
+                  "gasoline": "4.8320",
+                  "midGrade": "0.0000",
+                  "premium": "4.7490",
+                  "diesel": "5.9560",
+                  "name": "Clarkson",
+                  "lowername": "clarkson"
+                },
+                {
+                  "currency": "usd",
+                  "gasoline": "5.3960",
+                  "midGrade": "5.7070",
+                  "premium": "5.9120",
+                  "diesel": "6.2300",
+                  "name": "Longview",
+                  "lowername": "longview"
+                },
+                {
+                  "currency": "usd",
+                  "gasoline": "5.3320",
+                  "midGrade": "5.3960",
+                  "premium": "5.6760",
+                  "diesel": "6.2040",
+                  "name": "Mount Vernon-Anacortes",
+                  "lowername": "mount vernon-anacortes"
+                },
+                {
+                  "currency": "usd",
+                  "gasoline": "5.3210",
+                  "midGrade": "5.7090",
+                  "premium": "5.7720",
+                  "diesel": "6.4160",
+                  "name": "Walla Walla",
+                  "lowername": "walla walla"
+                },
+                {
+                  "currency": "usd",
+                  "gasoline": "5.1130",
+                  "midGrade": "5.3340",
+                  "premium": "5.5300",
+                  "diesel": "6.1340",
+                  "name": "Wenatchee",
+                  "lowername": "wenatchee"
+                }
+              ]
+            }
           }
         ]
       },
@@ -179,7 +197,212 @@
       },
       "selected": false,
       "dragging": false
+    },
+    {
+      "id": "n_mqidgptm_7h1y9",
+      "type": "transform",
+      "position": {
+        "x": 252.0374504143096,
+        "y": 511.4172731295621
+      },
+      "data": {
+        "label": "Filter Rows",
+        "componentId": "xf.filter",
+        "properties": {
+          "rejectOnError": false,
+          "predicate": {
+            "mode": "builder",
+            "match": "all",
+            "conditions": [
+              {
+                "id": "c_mqidhuif_pl21p",
+                "column": "success",
+                "op": "eq",
+                "value": "true"
+              }
+            ],
+            "sql": "\"success\" = 'true'",
+            "rawSql": "\"result\" = ''"
+          }
+        },
+        "schema": [
+          {
+            "name": "success",
+            "type": "bool",
+            "nullable": true
+          },
+          {
+            "name": "result",
+            "type": "json",
+            "nullable": true
+          }
+        ],
+        "sampleRows": [
+          {
+            "success": true,
+            "result": {
+              "state": [
+                {
+                  "currency": "usd",
+                  "name": "Washington",
+                  "lowername": "washington",
+                  "gasoline": "5.4680",
+                  "midGrade": "5.7650",
+                  "premium": "6.0090",
+                  "diesel": "6.3990"
+                }
+              ],
+              "cities": [
+                {
+                  "currency": "usd",
+                  "gasoline": "5.3550",
+                  "midGrade": "5.5750",
+                  "premium": "5.9030",
+                  "diesel": "6.0370",
+                  "name": "Bellingham",
+                  "lowername": "bellingham"
+                },
+                {
+                  "currency": "usd",
+                  "gasoline": "5.6630",
+                  "midGrade": "5.9090",
+                  "premium": "6.1880",
+                  "diesel": "6.4190",
+                  "name": "Bremerton",
+                  "lowername": "bremerton"
+                },
+                {
+                  "currency": "usd",
+                  "gasoline": "5.4610",
+                  "midGrade": "5.6970",
+                  "premium": "5.9160",
+                  "diesel": "6.6030",
+                  "name": "Olympia",
+                  "lowername": "olympia"
+                },
+                {
+                  "currency": "usd",
+                  "gasoline": "5.1220",
+                  "midGrade": "5.4250",
+                  "premium": "5.6790",
+                  "diesel": "6.0260",
+                  "name": "Richland-Kennewick-Pasco",
+                  "lowername": "richland-kennewick-pasco"
+                },
+                {
+                  "currency": "usd",
+                  "gasoline": "5.7470",
+                  "midGrade": "6.0050",
+                  "premium": "6.2420",
+                  "diesel": "6.6910",
+                  "name": "Seattle-Bellevue-Everett",
+                  "lowername": "seattle-bellevue-everett"
+                },
+                {
+                  "currency": "usd",
+                  "gasoline": "4.9840",
+                  "midGrade": "5.2500",
+                  "premium": "5.5380",
+                  "diesel": "6.0400",
+                  "name": "Spokane",
+                  "lowername": "spokane"
+                },
+                {
+                  "currency": "usd",
+                  "gasoline": "5.5880",
+                  "midGrade": "5.8400",
+                  "premium": "6.0660",
+                  "diesel": "6.5850",
+                  "name": "Tacoma",
+                  "lowername": "tacoma"
+                },
+                {
+                  "currency": "usd",
+                  "gasoline": "5.2010",
+                  "midGrade": "5.4300",
+                  "premium": "5.7320",
+                  "diesel": "6.1380",
+                  "name": "Yakima",
+                  "lowername": "yakima"
+                },
+                {
+                  "currency": "usd",
+                  "gasoline": "5.3630",
+                  "midGrade": "5.6460",
+                  "premium": "5.8650",
+                  "diesel": "6.1770",
+                  "name": "Vancouver",
+                  "lowername": "vancouver"
+                },
+                {
+                  "currency": "usd",
+                  "gasoline": "4.8320",
+                  "midGrade": "0.0000",
+                  "premium": "4.7490",
+                  "diesel": "5.9560",
+                  "name": "Clarkson",
+                  "lowername": "clarkson"
+                },
+                {
+                  "currency": "usd",
+                  "gasoline": "5.3960",
+                  "midGrade": "5.7070",
+                  "premium": "5.9120",
+                  "diesel": "6.2300",
+                  "name": "Longview",
+                  "lowername": "longview"
+                },
+                {
+                  "currency": "usd",
+                  "gasoline": "5.3320",
+                  "midGrade": "5.3960",
+                  "premium": "5.6760",
+                  "diesel": "6.2040",
+                  "name": "Mount Vernon-Anacortes",
+                  "lowername": "mount vernon-anacortes"
+                },
+                {
+                  "currency": "usd",
+                  "gasoline": "5.3210",
+                  "midGrade": "5.7090",
+                  "premium": "5.7720",
+                  "diesel": "6.4160",
+                  "name": "Walla Walla",
+                  "lowername": "walla walla"
+                },
+                {
+                  "currency": "usd",
+                  "gasoline": "5.1130",
+                  "midGrade": "5.3340",
+                  "premium": "5.5300",
+                  "diesel": "6.1340",
+                  "name": "Wenatchee",
+                  "lowername": "wenatchee"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "measured": {
+        "width": 220,
+        "height": 193
+      },
+      "selected": true,
+      "dragging": false
     }
   ],
-  "edges": []
+  "edges": [
+    {
+      "type": "duckle",
+      "source": "n_mqibjkk4_w577o",
+      "sourceHandle": "main",
+      "target": "n_mqidgptm_7h1y9",
+      "targetHandle": "main",
+      "data": {
+        "connectionType": "main"
+      },
+      "id": "xy-edge__n_mqibjkk4_w577omain-n_mqidgptm_7h1y9main"
+    }
+  ]
 }

@@ -26,3 +26,15 @@
 {"event":"stage_started","level":"info","node_id":"n_mqibjkk4_w577o","label":"REST","kind":"view","component":"src.rest","ts":"2026-06-17T17:06:54.288Z","run_id":"run-9960-1781716014287370800"}
 {"event":"stage_finished","level":"info","node_id":"n_mqibjkk4_w577o","kind":"view","status":"ok","rows":14,"duration_ms":451,"error":null,"component":"src.rest","label":"REST","ts":"2026-06-17T17:06:54.955Z","run_id":"run-9960-1781716014287370800"}
 {"event":"run_finished","level":"info","status":"ok","duration_ms":668,"ts":"2026-06-17T17:06:54.955Z","run_id":"run-9960-1781716014287370800"}
+{"event":"run_started","level":"info","total_stages":2,"ts":"2026-06-17T17:57:40.905Z","run_id":"run-9960-1781719060904585700"}
+{"event":"stage_started","level":"info","node_id":"n_mqibjkk4_w577o","label":"REST","kind":"view","component":"src.rest","ts":"2026-06-17T17:57:40.930Z","run_id":"run-9960-1781719060904585700"}
+{"event":"stage_finished","level":"info","node_id":"n_mqibjkk4_w577o","kind":"view","status":"ok","rows":14,"duration_ms":1094,"error":null,"component":"src.rest","label":"REST","ts":"2026-06-17T17:57:42.331Z","run_id":"run-9960-1781719060904585700"}
+{"event":"stage_started","level":"info","node_id":"n_mqidgptm_7h1y9","label":"Filter Rows","kind":"view","component":"xf.filter","ts":"2026-06-17T17:57:42.331Z","run_id":"run-9960-1781719060904585700"}
+{"event":"stage_finished","level":"error","node_id":"n_mqidgptm_7h1y9","kind":"view","status":"error","rows":null,"duration_ms":260,"error":"query: Binder Error: Referenced column \"success\" not found in FROM clause!\r\nCandidate bindings: \"diesel\", \"currency\", \"gasoline\"","category":"schema","component":"xf.filter","label":"Filter Rows","ts":"2026-06-17T17:57:42.634Z","run_id":"run-9960-1781719060904585700"}
+{"event":"run_finished","level":"error","status":"error","duration_ms":1730,"ts":"2026-06-17T17:57:42.634Z","run_id":"run-9960-1781719060904585700"}
+{"event":"run_started","level":"info","total_stages":2,"ts":"2026-06-17T17:58:04.903Z","run_id":"run-9960-1781719084902864500"}
+{"event":"stage_started","level":"info","node_id":"n_mqibjkk4_w577o","label":"REST","kind":"view","component":"src.rest","ts":"2026-06-17T17:58:04.903Z","run_id":"run-9960-1781719084902864500"}
+{"event":"stage_finished","level":"info","node_id":"n_mqibjkk4_w577o","kind":"view","status":"ok","rows":1,"duration_ms":493,"error":null,"component":"src.rest","label":"REST","ts":"2026-06-17T17:58:05.612Z","run_id":"run-9960-1781719084902864500"}
+{"event":"stage_started","level":"info","node_id":"n_mqidgptm_7h1y9","label":"Filter Rows","kind":"view","component":"xf.filter","ts":"2026-06-17T17:58:05.612Z","run_id":"run-9960-1781719084902864500"}
+{"event":"stage_finished","level":"info","node_id":"n_mqidgptm_7h1y9","kind":"view","status":"ok","rows":1,"duration_ms":262,"error":null,"component":"xf.filter","label":"Filter Rows","ts":"2026-06-17T17:58:06.091Z","run_id":"run-9960-1781719084902864500"}
+{"event":"run_finished","level":"info","status":"ok","duration_ms":1188,"ts":"2026-06-17T17:58:06.091Z","run_id":"run-9960-1781719084902864500"}
