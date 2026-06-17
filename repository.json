@@ -1,0 +1,49 @@
+[
+  {
+    "id": "root",
+    "name": "Duckle Project",
+    "type": "project"
+  },
+  {
+    "id": "pipelines",
+    "name": "Pipelines",
+    "type": "folder",
+    "parentId": "root"
+  },
+  {
+    "id": "connections",
+    "name": "Connections",
+    "type": "folder",
+    "parentId": "root"
+  },
+  {
+    "id": "contexts",
+    "name": "Contexts",
+    "type": "folder",
+    "parentId": "root"
+  },
+  {
+    "id": "routines",
+    "name": "Routines",
+    "type": "folder",
+    "parentId": "root"
+  },
+  {
+    "id": "docs",
+    "name": "Documentation",
+    "type": "folder",
+    "parentId": "root"
+  },
+  {
+    "id": "f_mq8im87x",
+    "name": "new_folder_6",
+    "type": "folder",
+    "parentId": "root"
+  },
+  {
+    "id": "p_mqibjif4_ab7ky",
+    "name": "trade_prices",
+    "type": "pipeline",
+    "parentId": "pipelines"
+  }
+]

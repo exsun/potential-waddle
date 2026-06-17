@@ -1,0 +1,28 @@
+[
+  {
+    "at": "2026-06-10T20:42:15.967678700+00:00",
+    "status": "error",
+    "duration_ms": 507,
+    "rows": 0,
+    "node_count": 1,
+    "trigger": "manual",
+    "error": "CSV: query: IO Error: Could not write file \"C:\\Users\\home\\AppData\\Local\\Temp\\duckle_run_100_1781124135457793400_8.duckdb\" (error in WriteFile): There is not enough space on the disk."
+  },
+  {
+    "at": "2026-06-10T20:43:46.802744100+00:00",
+    "status": "error",
+    "duration_ms": 996,
+    "rows": 0,
+    "node_count": 1,
+    "trigger": "manual",
+    "error": "CSV: query: Binder Error: COLUMN_TYPES error: Columns with names: \"order_id\",\"customer_id\",\"status\",\"amount\",\"created_at\",\"currency\" do not exist in the CSV File\r\n\r\nLINE 1: ....csv', header=true, delim=',', quote='\"', encoding='utf-8', types = {'order_id': 'BIGINT', 'customer_id': 'BIGINT...\r\n                                                                   ^"
+  },
+  {
+    "at": "2026-06-10T20:44:13.366074800+00:00",
+    "status": "ok",
+    "duration_ms": 11564,
+    "rows": 48,
+    "node_count": 2,
+    "trigger": "manual"
+  }
+]

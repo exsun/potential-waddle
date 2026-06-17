@@ -1,0 +1,149 @@
+[
+  {
+    "at": "2026-06-07T15:57:13.496257100+00:00",
+    "status": "ok",
+    "duration_ms": 1449,
+    "rows": 48,
+    "node_count": 2,
+    "trigger": "manual"
+  },
+  {
+    "at": "2026-06-07T15:58:38.434646600+00:00",
+    "status": "ok",
+    "duration_ms": 810,
+    "rows": 72,
+    "node_count": 3,
+    "trigger": "manual"
+  },
+  {
+    "at": "2026-06-07T16:00:53.029831700+00:00",
+    "status": "ok",
+    "duration_ms": 1815,
+    "rows": 72,
+    "node_count": 3,
+    "trigger": "manual"
+  },
+  {
+    "at": "2026-06-07T16:02:40.647456100+00:00",
+    "status": "error",
+    "duration_ms": 0,
+    "rows": 0,
+    "node_count": 0,
+    "trigger": "manual",
+    "error": "config: Rename Columns (xf.rename / n_mq3ys4yb_81g49): column '5. Test Date / time' not found in upstream (did you mean '5. Test Date / Time'?)"
+  },
+  {
+    "at": "2026-06-07T16:02:43.991639100+00:00",
+    "status": "error",
+    "duration_ms": 0,
+    "rows": 0,
+    "node_count": 0,
+    "trigger": "manual",
+    "error": "config: Rename Columns (xf.rename / n_mq3ys4yb_81g49): column '5. Test Date / time' not found in upstream (did you mean '5. Test Date / Time'?)"
+  },
+  {
+    "at": "2026-06-07T16:03:05.299927300+00:00",
+    "status": "ok",
+    "duration_ms": 1881,
+    "rows": 72,
+    "node_count": 3,
+    "trigger": "manual"
+  },
+  {
+    "at": "2026-06-07T16:04:46.416332200+00:00",
+    "status": "ok",
+    "duration_ms": 2564,
+    "rows": 84,
+    "node_count": 4,
+    "trigger": "manual"
+  },
+  {
+    "at": "2026-06-07T16:08:01.705671900+00:00",
+    "status": "ok",
+    "duration_ms": 2892,
+    "rows": 96,
+    "node_count": 5,
+    "trigger": "manual"
+  },
+  {
+    "at": "2026-06-07T16:10:06.572934300+00:00",
+    "status": "ok",
+    "duration_ms": 2285,
+    "rows": 84,
+    "node_count": 4,
+    "trigger": "manual"
+  },
+  {
+    "at": "2026-06-07T16:11:26.517502100+00:00",
+    "status": "ok",
+    "duration_ms": 2390,
+    "rows": 96,
+    "node_count": 4,
+    "trigger": "manual"
+  },
+  {
+    "at": "2026-06-07T16:13:00.026907400+00:00",
+    "status": "ok",
+    "duration_ms": 2598,
+    "rows": 102,
+    "node_count": 5,
+    "trigger": "manual"
+  },
+  {
+    "at": "2026-06-07T16:13:29.664081500+00:00",
+    "status": "ok",
+    "duration_ms": 2637,
+    "rows": 102,
+    "node_count": 5,
+    "trigger": "manual"
+  },
+  {
+    "at": "2026-06-07T16:14:40.843670300+00:00",
+    "status": "ok",
+    "duration_ms": 3108,
+    "rows": 108,
+    "node_count": 6,
+    "trigger": "manual"
+  },
+  {
+    "at": "2026-06-07T16:16:02.129729500+00:00",
+    "status": "ok",
+    "duration_ms": 2980,
+    "rows": 132,
+    "node_count": 7,
+    "trigger": "manual"
+  },
+  {
+    "at": "2026-06-07T16:16:26.062358400+00:00",
+    "status": "error",
+    "duration_ms": 3875,
+    "rows": 108,
+    "node_count": 7,
+    "trigger": "manual",
+    "error": "Z-Score: Binder Error: Referenced column \"weight\" not found in FROM clause!\r\nCandidate bindings: \"avg_weight\", \"datetime\"\r\n\r\nLINE 1: ... \"n_mq3zh059_0lfz7\" AS SELECT *, CASE WHEN stddev_samp(CAST(\"weight\" AS DOUBLE)) OVER () = 0 THEN NULL ELSE (CAST(\"weight...\r\n                                                                       ^"
+  },
+  {
+    "at": "2026-06-07T16:16:40.132264800+00:00",
+    "status": "ok",
+    "duration_ms": 5344,
+    "rows": 114,
+    "node_count": 7,
+    "trigger": "manual"
+  },
+  {
+    "at": "2026-06-07T16:22:17.195728400+00:00",
+    "status": "ok",
+    "duration_ms": 2997,
+    "rows": 120,
+    "node_count": 8,
+    "trigger": "manual"
+  },
+  {
+    "at": "2026-06-07T17:02:06.673226400+00:00",
+    "status": "ok",
+    "duration_ms": 3791,
+    "rows": 114,
+    "node_count": 7,
+    "trigger": "manual"
+  }
+]

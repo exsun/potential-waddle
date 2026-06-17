@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "engine": "duckdb",
+  "jobs": [
+    {
+      "id": "p_mqibjif4_ab7ky",
+      "name": "trade_prices",
+      "dirty": false
+    }
+  ],
+  "activeJobId": "p_mqibjif4_ab7ky"
+}

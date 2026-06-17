@@ -1,0 +1,393 @@
+[
+  {
+    "at": "2026-06-06T15:53:33.698972400+00:00",
+    "status": "error",
+    "duration_ms": 380,
+    "rows": 10,
+    "node_count": 2,
+    "trigger": "manual",
+    "error": "Filter: Binder Error: Referenced column \"status\" not found in FROM clause!\r\nCandidate bindings: \"athlete\", \"raw_data\", \"test_date\", \"test_name\"\r\n\r\nLINE 1: CREATE OR REPLACE VIEW \"t1\" AS SELECT * FROM \"s1\" WHERE status = 'paid';\r\n                                                                ^"
+  },
+  {
+    "at": "2026-06-06T15:54:02.888431500+00:00",
+    "status": "ok",
+    "duration_ms": 664,
+    "rows": 30,
+    "node_count": 3,
+    "trigger": "manual"
+  },
+  {
+    "at": "2026-06-06T16:12:57.538269800+00:00",
+    "status": "error",
+    "duration_ms": 0,
+    "rows": 0,
+    "node_count": 0,
+    "trigger": "manual",
+    "error": "config: Chroma (src.chroma / n_mq2jruka_31sbd): 'src.chroma' isn't executable on the DuckDB engine yet - it's a preview component."
+  },
+  {
+    "at": "2026-06-07T15:20:42.839293500+00:00",
+    "status": "error",
+    "duration_ms": 0,
+    "rows": 0,
+    "node_count": 0,
+    "trigger": "manual",
+    "error": "config: Chroma (src.chroma / n_mq2jruka_31sbd): 'src.chroma' isn't executable on the DuckDB engine yet - it's a preview component."
+  },
+  {
+    "at": "2026-06-07T15:53:02.708992500+00:00",
+    "status": "error",
+    "duration_ms": 607,
+    "rows": 0,
+    "node_count": 1,
+    "trigger": "manual",
+    "error": "CSV: Binder Error: COLUMN_TYPES error: Columns with names: \"order_id\",\"customer_id\",\"status\",\"amount\",\"created_at\",\"currency\" do not exist in the CSV File\r\n\r\nLINE 1: CREATE OR REPLACE VIEW \"n_mq3ylhh0_27ri8\" AS SELECT * FROM read_csv_auto('G:\\Downloads\\inbody\\inbody970_data.csv',...\r\n                                                                   ^"
+  },
+  {
+    "at": "2026-06-10T15:49:16.874172300+00:00",
+    "status": "error",
+    "duration_ms": 0,
+    "rows": 0,
+    "node_count": 0,
+    "trigger": "manual",
+    "error": "config: Rename Columns (xf.rename / n_mq88udh6_twglu): column '1 ID' not found in upstream. Available columns: 1. ID, 2. Height, 3. Gender, 4. Age, 5. Test Date / Time, 6. Weight"
+  },
+  {
+    "at": "2026-06-10T15:49:23.471683900+00:00",
+    "status": "error",
+    "duration_ms": 1,
+    "rows": 0,
+    "node_count": 0,
+    "trigger": "manual",
+    "error": "config: Rename Columns (xf.rename / n_mq88udh6_twglu): column '1 ID' not found in upstream. Available columns: 1. ID, 2. Height, 3. Gender, 4. Age, 5. Test Date / Time, 6. Weight"
+  },
+  {
+    "at": "2026-06-10T15:49:37.431813+00:00",
+    "status": "ok",
+    "duration_ms": 2940,
+    "rows": 72,
+    "node_count": 3,
+    "trigger": "manual"
+  },
+  {
+    "at": "2026-06-10T15:50:43.064768800+00:00",
+    "status": "ok",
+    "duration_ms": 2491,
+    "rows": 72,
+    "node_count": 3,
+    "trigger": "manual"
+  },
+  {
+    "at": "2026-06-10T15:51:33.309946400+00:00",
+    "status": "ok",
+    "duration_ms": 2562,
+    "rows": 72,
+    "node_count": 3,
+    "trigger": "manual"
+  },
+  {
+    "at": "2026-06-10T15:52:58.986136500+00:00",
+    "status": "ok",
+    "duration_ms": 2592,
+    "rows": 72,
+    "node_count": 3,
+    "trigger": "manual"
+  },
+  {
+    "at": "2026-06-10T20:39:59.062256500+00:00",
+    "status": "error",
+    "duration_ms": 0,
+    "rows": 0,
+    "node_count": 0,
+    "trigger": "manual",
+    "error": "config: Schedule (ctl.schedule / n_mq8j7odv_p2yuf): 'ctl.schedule' isn't executable on the DuckDB engine yet - it's a preview component."
+  },
+  {
+    "at": "2026-06-16T17:19:23.966311900+00:00",
+    "status": "error",
+    "duration_ms": 307,
+    "rows": 0,
+    "node_count": 1,
+    "trigger": "manual",
+    "error": "Elasticsearch: query: Elastic HTTP transport to https://46.249.102.86:9200/telegram_socialmedia/_search: https://46.249.102.86:9200/telegram_socialmedia/_search: Connection Failed: tls connection init failed: invalid peer certificate: UnknownIssuer",
+    "category": "network"
+  },
+  {
+    "at": "2026-06-16T17:23:54.035197800+00:00",
+    "status": "error",
+    "duration_ms": 473,
+    "rows": 0,
+    "node_count": 1,
+    "trigger": "manual",
+    "error": "Elasticsearch: query: Elastic HTTP transport to https://46.249.102.86:9200/telegram-v1.15/_search: https://46.249.102.86:9200/telegram-v1.15/_search: Connection Failed: tls connection init failed: invalid peer certificate: UnknownIssuer",
+    "category": "network"
+  },
+  {
+    "at": "2026-06-16T17:24:02.856738200+00:00",
+    "status": "error",
+    "duration_ms": 289,
+    "rows": 0,
+    "node_count": 1,
+    "trigger": "manual",
+    "error": "Elasticsearch: query: Elastic HTTP transport to http://46.249.102.86:9200/telegram-v1.15/_search: http://46.249.102.86:9200/telegram-v1.15/_search: Network Error: Unexpected EOF",
+    "category": "other"
+  },
+  {
+    "at": "2026-06-16T17:24:07.327613600+00:00",
+    "status": "error",
+    "duration_ms": 244,
+    "rows": 0,
+    "node_count": 1,
+    "trigger": "manual",
+    "error": "Elasticsearch: query: Elastic HTTP transport to http://46.249.102.86:9200/telegram-v1.15/_search: http://46.249.102.86:9200/telegram-v1.15/_search: Network Error: Unexpected EOF",
+    "category": "other"
+  },
+  {
+    "at": "2026-06-16T17:24:53.284613900+00:00",
+    "status": "error",
+    "duration_ms": 284,
+    "rows": 0,
+    "node_count": 1,
+    "trigger": "manual",
+    "error": "Elasticsearch: query: Elastic HTTP transport to http://46.249.102.86:9200/telegram-v1.15/_search: http://46.249.102.86:9200/telegram-v1.15/_search: Network Error: Unexpected EOF",
+    "category": "other"
+  },
+  {
+    "at": "2026-06-16T17:25:06.482440300+00:00",
+    "status": "error",
+    "duration_ms": 546,
+    "rows": 0,
+    "node_count": 1,
+    "trigger": "manual",
+    "error": "Elasticsearch: query: Elastic HTTP transport to https://46.249.102.86:9200/telegram-v1.15/_search: https://46.249.102.86:9200/telegram-v1.15/_search: Connection Failed: tls connection init failed: invalid peer certificate: UnknownIssuer",
+    "category": "network"
+  },
+  {
+    "at": "2026-06-16T17:26:43.128950+00:00",
+    "status": "error",
+    "duration_ms": 314,
+    "rows": 0,
+    "node_count": 1,
+    "trigger": "manual",
+    "error": "Elasticsearch: query: Elastic HTTP transport to https://46.249.102.86:9200/telegram-v1.15/_search: https://46.249.102.86:9200/telegram-v1.15/_search: Connection Failed: tls connection init failed: invalid peer certificate: UnknownIssuer",
+    "category": "network"
+  },
+  {
+    "at": "2026-06-16T17:26:54.266321300+00:00",
+    "status": "error",
+    "duration_ms": 345,
+    "rows": 0,
+    "node_count": 1,
+    "trigger": "manual",
+    "error": "Elasticsearch: query: Elastic HTTP transport to http://46.249.102.86:9200/telegram-v1.15/_search: http://46.249.102.86:9200/telegram-v1.15/_search: Network Error: Unexpected EOF",
+    "category": "other"
+  },
+  {
+    "at": "2026-06-16T17:27:00.344773200+00:00",
+    "status": "error",
+    "duration_ms": 267,
+    "rows": 0,
+    "node_count": 1,
+    "trigger": "manual",
+    "error": "Elasticsearch: query: Elastic HTTP transport to https://46.249.102.86:9200/telegram-v1.15/_search: https://46.249.102.86:9200/telegram-v1.15/_search: Connection Failed: tls connection init failed: invalid peer certificate: UnknownIssuer",
+    "category": "network"
+  },
+  {
+    "at": "2026-06-16T17:27:53.443254400+00:00",
+    "status": "error",
+    "duration_ms": 233,
+    "rows": 0,
+    "node_count": 1,
+    "trigger": "manual",
+    "error": "Elasticsearch: query: Elastic HTTP transport to https://46.249.102.86:9200/telegram-v1.15/_search: https://46.249.102.86:9200/telegram-v1.15/_search: Connection Failed: tls connection init failed: invalid peer certificate: UnknownIssuer",
+    "category": "network"
+  },
+  {
+    "at": "2026-06-16T17:28:25.411056800+00:00",
+    "status": "error",
+    "duration_ms": 229,
+    "rows": 0,
+    "node_count": 1,
+    "trigger": "manual",
+    "error": "Elasticsearch: query: Elastic HTTP transport to https://46.249.102.86:9200/telegram-v1.15/_search: https://46.249.102.86:9200/telegram-v1.15/_search: Connection Failed: tls connection init failed: invalid peer certificate: UnknownIssuer",
+    "category": "network"
+  },
+  {
+    "at": "2026-06-16T17:29:17.509662+00:00",
+    "status": "error",
+    "duration_ms": 262,
+    "rows": 0,
+    "node_count": 1,
+    "trigger": "manual",
+    "error": "Elasticsearch: query: Elastic HTTP transport to https://46.249.102.86:5601/telegram-v1.15/_search: https://46.249.102.86:5601/telegram-v1.15/_search: Connection Failed: tls connection init failed: received corrupt message of type InvalidContentType",
+    "category": "other"
+  },
+  {
+    "at": "2026-06-16T17:29:24.470469900+00:00",
+    "status": "error",
+    "duration_ms": 236,
+    "rows": 0,
+    "node_count": 1,
+    "trigger": "manual",
+    "error": "Elasticsearch: query: Elastic HTTP 404 from http://46.249.102.86:5601/telegram-v1.15/_search: {\"statusCode\":404,\"error\":\"Not Found\",\"message\":\"Not Found\"}",
+    "category": "other"
+  },
+  {
+    "at": "2026-06-16T17:29:33.504771900+00:00",
+    "status": "error",
+    "duration_ms": 3,
+    "rows": 0,
+    "node_count": 1,
+    "trigger": "manual",
+    "error": "Elasticsearch: query: Elastic HTTP transport to https//46.249.102.86:5601/telegram-v1.15/_search: Bad URL: failed to parse URL: RelativeUrlWithoutBase: relative URL without a base",
+    "category": "other"
+  },
+  {
+    "at": "2026-06-16T17:30:27.024664100+00:00",
+    "status": "error",
+    "duration_ms": 2,
+    "rows": 0,
+    "node_count": 1,
+    "trigger": "manual",
+    "error": "Elasticsearch: query: Elastic HTTP transport to 46.249.102.86:5601/telegram-v1.15/_search: Bad URL: failed to parse URL: RelativeUrlWithoutBase: relative URL without a base",
+    "category": "other"
+  },
+  {
+    "at": "2026-06-16T17:30:28.009473+00:00",
+    "status": "error",
+    "duration_ms": 2,
+    "rows": 0,
+    "node_count": 1,
+    "trigger": "manual",
+    "error": "Elasticsearch: query: Elastic HTTP transport to 46.249.102.86:5601/telegram-v1.15/_search: Bad URL: failed to parse URL: RelativeUrlWithoutBase: relative URL without a base",
+    "category": "other"
+  },
+  {
+    "at": "2026-06-16T17:30:28.748581600+00:00",
+    "status": "error",
+    "duration_ms": 2,
+    "rows": 0,
+    "node_count": 1,
+    "trigger": "manual",
+    "error": "Elasticsearch: query: Elastic HTTP transport to 46.249.102.86:5601/telegram-v1.15/_search: Bad URL: failed to parse URL: RelativeUrlWithoutBase: relative URL without a base",
+    "category": "other"
+  },
+  {
+    "at": "2026-06-16T17:30:35.584535600+00:00",
+    "status": "error",
+    "duration_ms": 3,
+    "rows": 0,
+    "node_count": 1,
+    "trigger": "manual",
+    "error": "Elasticsearch: query: Elastic HTTP transport to 46.249.102.86:9200/telegram-v1.15/_search: Bad URL: failed to parse URL: RelativeUrlWithoutBase: relative URL without a base",
+    "category": "other"
+  },
+  {
+    "at": "2026-06-16T17:30:36.504187900+00:00",
+    "status": "error",
+    "duration_ms": 4,
+    "rows": 0,
+    "node_count": 1,
+    "trigger": "manual",
+    "error": "Elasticsearch: query: Elastic HTTP transport to 46.249.102.86:9200/telegram-v1.15/_search: Bad URL: failed to parse URL: RelativeUrlWithoutBase: relative URL without a base",
+    "category": "other"
+  },
+  {
+    "at": "2026-06-16T17:34:02.501904400+00:00",
+    "status": "error",
+    "duration_ms": 5,
+    "rows": 0,
+    "node_count": 1,
+    "trigger": "manual",
+    "error": "Elasticsearch: query: Elastic HTTP transport to 46.249.102.86:9200/telegram-v1.15/_search: Bad URL: failed to parse URL: RelativeUrlWithoutBase: relative URL without a base",
+    "category": "other"
+  },
+  {
+    "at": "2026-06-16T17:34:03.473929700+00:00",
+    "status": "error",
+    "duration_ms": 1,
+    "rows": 0,
+    "node_count": 1,
+    "trigger": "manual",
+    "error": "Elasticsearch: query: Elastic HTTP transport to 46.249.102.86:9200/telegram-v1.15/_search: Bad URL: failed to parse URL: RelativeUrlWithoutBase: relative URL without a base",
+    "category": "other"
+  },
+  {
+    "at": "2026-06-16T17:34:13.946081700+00:00",
+    "status": "error",
+    "duration_ms": 267,
+    "rows": 0,
+    "node_count": 1,
+    "trigger": "manual",
+    "error": "Elasticsearch: query: Elastic HTTP transport to https://46.249.102.86:9200/telegram-v1.15/_search: https://46.249.102.86:9200/telegram-v1.15/_search: Connection Failed: tls connection init failed: invalid peer certificate: UnknownIssuer",
+    "category": "network"
+  },
+  {
+    "at": "2026-06-16T18:51:38.185348400+00:00",
+    "status": "error",
+    "duration_ms": 8089,
+    "rows": 0,
+    "node_count": 1,
+    "trigger": "manual",
+    "error": "Elasticsearch: query: Elastic HTTP transport to https://46.249.102.86:9200/telegram-v1.15/_search: https://46.249.102.86:9200/telegram-v1.15/_search: Connection Failed: tls connection init failed: invalid peer certificate: UnknownIssuer",
+    "category": "network"
+  },
+  {
+    "at": "2026-06-17T16:52:36.943087300+00:00",
+    "status": "error",
+    "duration_ms": 534,
+    "rows": 0,
+    "node_count": 1,
+    "trigger": "manual",
+    "error": "Elasticsearch: query: Elastic HTTP transport to https://46.249.102.86:9200/telegram-v1.15/_search: https://46.249.102.86:9200/telegram-v1.15/_search: Connection Failed: tls connection init failed: invalid peer certificate: UnknownIssuer",
+    "category": "network"
+  },
+  {
+    "at": "2026-06-17T16:57:57.535058400+00:00",
+    "status": "error",
+    "duration_ms": 996,
+    "rows": 0,
+    "node_count": 1,
+    "trigger": "manual",
+    "error": "REST: query: REST HTTP 401 from https://api.collectapi.com/gasPrice/stateUsaPrice?state=WA: Unauthorized",
+    "category": "auth"
+  },
+  {
+    "at": "2026-06-17T16:58:07.434064+00:00",
+    "status": "error",
+    "duration_ms": 176,
+    "rows": 0,
+    "node_count": 1,
+    "trigger": "manual",
+    "error": "REST: query: REST HTTP 401 from https://api.collectapi.com/gasPrice/stateUsaPrice?state=WA: Unauthorized",
+    "category": "auth"
+  },
+  {
+    "at": "2026-06-17T16:58:14.822945500+00:00",
+    "status": "error",
+    "duration_ms": 169,
+    "rows": 0,
+    "node_count": 1,
+    "trigger": "manual",
+    "error": "REST: query: REST HTTP 401 from https://api.collectapi.com/gasPrice/stateUsaPrice?state=WA: Unauthorized",
+    "category": "auth"
+  },
+  {
+    "at": "2026-06-17T16:59:33.213388400+00:00",
+    "status": "error",
+    "duration_ms": 219,
+    "rows": 0,
+    "node_count": 1,
+    "trigger": "manual",
+    "error": "REST: query: REST HTTP 401 from https://api.collectapi.com/gasPrice/stateUsaPrice?state=WA: Unauthorized",
+    "category": "auth"
+  },
+  {
+    "at": "2026-06-17T17:01:26.250209900+00:00",
+    "status": "ok",
+    "duration_ms": 4896,
+    "rows": 0,
+    "node_count": 5,
+    "trigger": "manual"
+  }
+]
